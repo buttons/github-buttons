@@ -1,5 +1,5 @@
 /*!
- * github-buttons v2.33.1
+ * github-buttons v2.33.2
  * (c) 2026 なつき
  * @license BSD-2-Clause
  */
